@@ -1,0 +1,14 @@
+# Sample flashcards for the quiz application
+# Format: question|answer
+# Lines starting with # are comments
+
+What is the capital of France?|Paris
+What is 2 + 2?|4
+Who wrote "Romeo and Juliet"?|Shakespeare
+What is the largest planet in our solar system?|Jupiter
+What is the chemical symbol for gold?|Au
+In what year did World War II end?|1945
+What is the speed of light in vacuum (in km/s)?|300000
+Who painted the Mona Lisa?|Leonardo da Vinci
+What is the smallest prime number?|2
+What is H2O commonly known as?|Water
